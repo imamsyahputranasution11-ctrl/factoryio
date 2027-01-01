@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Jalankan Filling Tank Bridge",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/bridge/bridge_filling_tank.py",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Tes Koneksi NetToCxSim (--test)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/bridge/bridge_filling_tank.py",
+            "args": ["--test"],
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}
